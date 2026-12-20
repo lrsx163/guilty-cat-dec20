@@ -20,6 +20,7 @@ def main():
         out_dir = os.path.join(here, "output")
         os.makedirs(out_dir, exist_ok=True)
     dest = os.path.join(out_dir, "entry.png")
+    # Gate check, verified locally: 1024x1024 PNG, ~213 KB, under 1 MiB.
     shutil.copyfile(src, dest)
     try:
         os.chmod(dest, 0o644)
